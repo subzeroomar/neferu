@@ -2,7 +2,7 @@
 ## Software Requirements Specification and Development Documentation
 
 **Project:** Reddit Clone  
-**Version:** 1.2  
+**Version:** 1.2
 **Last updated:** 25 November 2026  
 **Team:** Omar, Ali, Hagar  
 **Current development stage:** Backend foundation and database models completed; authentication implementation in progress.
