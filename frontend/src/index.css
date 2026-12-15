@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian: #151311;
+  --color-obsidian-light: #1E1A18;
+  --color-obsidian-border: #2E2624;
+
+  --color-velvet: #4B262F;
+  --color-velvet-hover: #5E303B;
+  --color-velvet-muted: #321A20;
+
+  --color-almond: #EED3BA;
+  --color-almond-muted: #B89E89;
+  --color-almond-dark: #D8B99C;
+}
