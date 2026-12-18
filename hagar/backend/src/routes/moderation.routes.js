@@ -1,8 +1,8 @@
 import { Router } from 'express'
-import { deleteModeratedComment, deleteModeratedPost } from '../controllers/moderation.controller.js'
+import { moderationPending } from '../controllers/moderation.controller.js'
 import { requireAuth } from '../middleware/auth.middleware.js'
 
 const router = Router()
-router.delete('/posts/:postId', requireAuth, deleteModeratedPost)
-router.delete('/comments/:commentId', requireAuth, deleteModeratedComment)
+router.delete('/posts/:postId', requireAuth, moderationPending)
+router.delete('/comments/:commentId', requireAuth, moderationPending)
 export default router
