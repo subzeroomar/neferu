@@ -66,8 +66,8 @@ export async function sendTwoFactorEmail({ to, code, purpose = 'login' }) {
 
   const subject =
     purpose === 'setup'
-      ? 'Confirm your Hive two-factor authentication code'
-      : 'Your Hive sign-in verification code'
+      ? 'Confirm your Neferu two-factor authentication code'
+      : 'Your Neferu sign-in verification code'
 
   await resend.emails.send({
     from: process.env.MAIL_FROM,

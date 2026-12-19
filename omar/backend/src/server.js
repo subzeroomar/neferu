@@ -7,7 +7,7 @@ const startServer = async () => {
         await connectDB();
 
         app.listen(config.port, () => {
-            console.log(`Hive server running on port ${config.port}`);
+            console.log(`Neferu server running on port ${config.port}`);
             console.log(`Environment: ${config.nodeEnv}`);
         });
     } catch (error) {
