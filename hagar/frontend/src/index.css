@@ -1,1 +1,17 @@
 @import "tailwindcss";
+
+@theme {
+  --color-neferu-blue: #123499;
+  --color-neferu-blue-dark: #0B2266;
+  --color-neferu-gold: #E5A910;
+  --color-neferu-ochre: #A67217;
+  --color-neferu-terracotta: #E06A26;
+  --color-neferu-cream: #F6EBC1;
+  --color-neferu-papyrus: #FBF7EC;
+  --color-neferu-ink: #2C2111;
+}
+
+body {
+  background-color: var(--color-neferu-papyrus);
+  color: var(--color-neferu-ink);
+}

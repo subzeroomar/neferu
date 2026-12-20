@@ -1,1 +1,30 @@
- .workspace-start{max-width:760px;margin:48px auto;padding:24px;background:#fff;border:1px solid #e8e9e2;border-radius:14px;color:#343a31}.workspace-start nav{display:flex;gap:12px;margin-bottom:24px}
+.workspace-start {
+  max-width: 820px;
+  margin: 36px auto;
+  padding: 24px;
+  background: #fffdf7;
+  border: 1px solid #e6d59a;
+  border-top: 4px solid #123499;
+  border-radius: 14px;
+  color: #2c2111;
+  box-shadow: 0 6px 20px rgba(44, 33, 17, 0.06);
+}
+
+.workspace-start nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 24px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e6d59a;
+}
+
+.workspace-start nav a {
+  color: #123499;
+  font-weight: 600;
+}
+
+.workspace-start nav a:hover {
+  color: #e06a26;
+}
